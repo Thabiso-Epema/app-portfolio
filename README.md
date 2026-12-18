@@ -1,6 +1,6 @@
 # App portfolio of Thabiso
 
-**View the page: [carefulcamel61097.github.io/app-portfolio](https://carefulcamel61097.github.io/app-portfolio/)** (work in progress)
+**View the page: [thabiso-epema.github.io/app-portfolio](https://thabiso-epema.github.io/app-portfolio/)** (work in progress)
 
 A one-page site showing my apps (SportsPort, ConvoGo, Zouzou) and how I build with AI.
 
